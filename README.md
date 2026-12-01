@@ -13,7 +13,7 @@
 
 <br/>
 
-[Скачать Windows (Releases)](https://github.com/AshoTTMan/ReLauncher/releases/download/Beta-b079/ReLauncher_Setup.exe) • [Сообщить о баге](https://github.com/AshoTTMan/ReLauncher/issues) • [Настройки](#️-параметры-и-настройки) • [Скины](#-система-скинов)
+[Скачать Windows (Releases)](https://github.com/AshoTTMan/ReLauncher/releases/download/Beta-b068/ReLauncher_Setup.exe) • [Сообщить о баге](https://github.com/AshoTTMan/ReLauncher/issues) • [Настройки](#️-параметры-и-настройки) • [Скины](#-система-скинов)
 
 </div>
 
