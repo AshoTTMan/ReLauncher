@@ -6,7 +6,7 @@
 
 <br/>
 
-[![Version](https://img.shields.io/badge/Версия-b087-FF3B30?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshoTTMan/ReLauncher/releases)
+[![Version](https://img.shields.io/badge/Версия-b088-FF3B30?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshoTTMan/ReLauncher/releases)
 [![Platform](https://img.shields.io/badge/Платформа-Windows-0B0C0E?style=for-the-badge&logo=windows&logoColor=FF3B30)](https://github.com/AshoTTMan/ReLauncher)
 [![Python](https://img.shields.io/badge/Стек-Python_%7C_WebView-AD1457?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Status](https://img.shields.io/badge/Статус-Активный-30D158?style=for-the-badge)](https://github.com/AshoTTMan/ReLauncher)
