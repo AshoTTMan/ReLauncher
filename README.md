@@ -6,7 +6,7 @@
 
 <br/>
 
-[![Version](https://img.shields.io/badge/Версия-b079-FF3B30?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshoTTMan/ReLauncher/releases)
+[![Version](https://img.shields.io/badge/Версия-b087-FF3B30?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshoTTMan/ReLauncher/releases)
 [![Platform](https://img.shields.io/badge/Платформа-Windows-0B0C0E?style=for-the-badge&logo=windows&logoColor=FF3B30)](https://github.com/AshoTTMan/ReLauncher)
 [![Python](https://img.shields.io/badge/Стек-Python_%7C_WebView-AD1457?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Status](https://img.shields.io/badge/Статус-Активный-30D158?style=for-the-badge)](https://github.com/AshoTTMan/ReLauncher)
@@ -29,15 +29,26 @@
 
 <br/>
 
-### 📦 Система модпаков
+### 🗂️ Управление версиями и средами Java
+
+Вкладка «Версии» позволяет удобно управлять установленными версиями игры, загрузчиками и средами Java. Вы можете в один клик удалить лишние версии или загрузчики, а также очистить неиспользуемые среды Java, чтобы освободить место на диске (при необходимости лаунчер автоматически скачает нужную среду при следующем запуске).
+
+<img src="_previews/versions.png" alt="Вкладка Версии" width="100%" />
+
+<br/>
+
+### 📦 Система модпаков и встроенный браузер модов
 
 - **Установка в один клик:** просто перетащите файл `.mrpack` (Drag & Drop) в лаунчер.
 - **Экспорт:** сохраняйте свои сборки обратно в `.mrpack` через контекстное меню.
 - **Полная изоляция:** модпаки хранятся в `.relauncher\versions\ваши_модпаки`, каждый экземпляр имеет свою изолированную папку `mods` и конфиги.
 - **Поддержка загрузчиков:** Fabric, Forge, NeoForge, Quilt.
 - **Скины для модпаков:** возможность включить систему скинов лаунчера для модпаков.
+- **Браузер модов Modrinth:** устанавливайте моды прямо внутри лаунчера — ищите, сортируйте и добавляйте моды с Modrinth в один клик, а также перетаскивайте `.jar` файлы с диска.
 
 <img src="_previews/modpacks.png" alt="Модпаки" width="100%" />
+
+<img src="_previews/browser.png" alt="Браузер модов Modrinth" width="100%" />
 
 <br/>
 
